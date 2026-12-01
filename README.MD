@@ -1,23 +1,24 @@
-# Diinki Aero
+# ~~Diinki~~ Qasha Aero
 
-This is my frutiger aero themed rice, I will likely update it with time; so you can head over to the releases page for more concrete versions.
-I made a video of this rice, which you can watch here:
+This is diinki's frutiger aero themed rice, I forked it to sway with some of my flavor of tweaks.
+She made a video of her hyprland rice, which you can watch here:
 https://www.youtube.com/watch?v=Tx9dHc0MyHs
 
 ![alt text](./wallpapers/aquarium.png)
+(all wallpapers by diinki)
 
 # Installation Steps 🖥️
 
 You need to install the following dependencies on your system:
 
 - `eww` for widgets
-- `hyprland` the tiling window manager
-- `caja` the file explorer
+- `sway` the compositor
+- `dolphin` the file explorer
 - `waybar` the taskbar
 - `wofi` the application launcher.
 - I use the `kitty` terminal, but you can use whichever terminal emulator that you are comfortable with.
 
-On arch, you can install some of the above with `sudo pacman -S hyprland caja waybar wofi kitty`, installing `eww` has to
+On arch, you can install some of the above with `sudo pacman -S sway dolphin waybar wofi kitty`, installing `eww` has to
 be done separately, easiest way is from the AUR with yay.
 
 To install, copy all the folders in the `config` directory, to the `~/.config` directory on your system; make sure to backup your previous configs if you have them.
@@ -49,7 +50,7 @@ and then set the GTK theme to "diinki-aero" with either `gsettings` or the `dcon
 
 You can edit the keybinds in the hyprland config file as needed to match your preference, by default the most important ones:
 
-- `MOD` is the super key/windows key by default in this config.
+- `MOD` is the ~~super key/windows~~ alt key by default in this config.
   - `MOD + Enter` = opens terminal (by default, kitty, you need to have it installed or edit the config file).
   - `MOD + F` = Toggle maximize of a window
   - `MOD + D` = Open the Wofi application launcher
