@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=Tx9dHc0MyHs
 
 You need to install the following dependencies on your system:
 
+- `waypaper` for wallpaper manager (optional)
 - `eww` for widgets
 - `sway` the compositor
 - `dolphin` the file explorer
