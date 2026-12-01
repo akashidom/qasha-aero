@@ -110,7 +110,7 @@ input type:keyboard {
     bindsym $mod+t exec $term
 
     bindsym $mod+Return exec $file_manager
-    bindsym $mod+\ exec $browser
+    bindsym $mod+backslash exec $browser
 
     # Kill focused window
     bindsym $mod+q kill
@@ -293,5 +293,8 @@ exec kwalletd
 
 exec ~/.config/eww/scripts/start.sh
 exec waybar
+
+# debug
+exec code
 
 include /etc/sway/config.d/*
