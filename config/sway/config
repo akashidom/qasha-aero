@@ -42,7 +42,7 @@ shadow_color #00000059
 
 ### Variables
 #
-# Logo key. Use Mod1 for Alt.
+# Alt key.
 set $mod Mod1
 # Home row direction keys, like vim
 set $left h
