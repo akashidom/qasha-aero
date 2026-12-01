@@ -52,7 +52,7 @@ set $right l
 # Your preferred terminal emulator
 set $term kitty
 # Your preferred application launcher
-set $menu wofi --show drun
+set $menu ~/.config/wofi/wofi.sh
 
 ### Output configuration
 #
