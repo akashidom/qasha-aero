@@ -109,8 +109,8 @@ input type:keyboard {
     # Start a terminal
     bindsym $mod+t exec $term
 
-    bindsym $mod+e exec $file_manager
-    bindsym $mod+b exec $browser
+    bindsym $mod+Return exec $file_manager
+    bindsym $mod+\ exec $browser
 
     # Kill focused window
     bindsym $mod+q kill
@@ -288,6 +288,9 @@ bindsym $mod+r mode "resize"
 #    }
 #}
 exec nm-applet
+exec easyeffects --hide-window --service-mode
+exec kwalletd
+
 exec ~/.config/eww/scripts/start.sh
 exec waybar
 
