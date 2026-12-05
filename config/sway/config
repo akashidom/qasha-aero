@@ -288,13 +288,9 @@ bindsym $mod+r mode "resize"
 #    }
 #}
 exec nm-applet
-exec easyeffects --hide-window --service-mode
 exec kwalletd
 
 exec ~/.config/eww/scripts/start.sh
 exec waybar
-
-# debug
-exec code
 
 include /etc/sway/config.d/*
